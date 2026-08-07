@@ -10,7 +10,7 @@ redirect_from:
 ### Publications
 
 - Cheng Wang, <u>*Jinpu Cai*</u> (Co-first), Chongxiao Mao, Yuxuan Wang, Xinzhu Jiang, Yunhao Qiao, Luqi Yang, Luting Zhou, Qiuyu Lian, Hongyi Xin.  
-  **InfoGlobe: Local-and-Global Information-Preserving Statistical Manifold Learning for Single-Cell Transcriptomics**, ICML, 2026 (Under Review).
+  **InfoGlobe: Local-and-Global Information-Preserving Statistical Manifold Learning for Single-Cell Transcriptomics**, ICML, 2026.
 
 - <u>*Jinpu Cai*</u>, Yuxuan Wang, Yunhao Qiao, Cheng Wang, Ziqi Rong, Luting Zhou, Haoyang Liu, Meng Jiang, Hongbin Shen, Jingyi Jessica Li, Hongyi Xin.  
   **Information Geometry Reconciles Discrete and Continuous Variation in Single-Cell and Spatial Transcriptomic Analysis**, RECOMB, 2026.

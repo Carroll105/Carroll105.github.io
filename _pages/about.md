@@ -8,20 +8,21 @@ redirect_from:
 ---
 # Steven (Jinpu) Cai
 
-I am a Ph.D. candidate in **Electrical and Computer Engineering** at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/), advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912). My research sits at the intersection of Single-cell Multi-omics, Information Geometry and Machine Learning.
+Currently, I am a Research Investigator at the BeOne Institute, [BeOne Medicine](https://beonemedicines.com/), advised by [Dr.Minhong Yan](https://beonemedicines.com.br/leadership/minhong-yan-ph-d/) and [Dr. Wei Gu](https://scholar.google.com/citations?user=Eig3MawAAAAJ&hl=en), where I leverage Bioinformatics and Machine Learning to facilitate novel drug target discovery and accelerate translational research in oncology.
+
+I got my Ph.D in **Electrical and Computer Engineering** at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/), advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912). My research sits at the intersection of Single-cell Multi-omics, Information Geometry and Machine Learning.
 
 I also received joint training at a hospital as a Ph.D. student at [National Center for Cardiovascular Diseases](https://www.nccd.org.cn/News/Columns/Index/1113), Fuwai Hospital, Peking Union Medical College in China, supervised by [Prof.Shengshou Hu](https://www.fuwaihospital.org/News/Articles/Index/44) and [Prof. Liang Chen](https://www.researchgate.net/profile/Liang-Chen-152). 
 
-Currently, I am a Research Intern at the BeOne Institute, [BeOne Medicine](https://beonemedicines.com/), advised by [Dr.Minhong Yan](https://beonemedicines.com.br/leadership/minhong-yan-ph-d/) and [Dr. Wei Gu](https://scholar.google.com/citations?user=Eig3MawAAAAJ&hl=en), where I leverage Bioinformatics and Machine Learning to facilitate novel drug target discovery and accelerate translational research in oncology.
-
 My work leverages [Mathematics, Statistics and AI](https://carroll105.github.io/) to uncover hidden patterns in biological data to better understand complex disease mechanisms. I aim to translate these insights into predictive models that support target discovery, therapeutic development, and precision medicine.
 
-
-**I am always open to academic collaborations.** If you are interested in my research or seeking partnerships in Bio-AI, please feel free to reach out at **jinpu.cai@sjtu.edu.cn**.
+**I am always open to academic collaborations.** If you are interested in my research or seeking partnerships in Bio-AI, please feel free to reach out at **jinpucai99@gmail.com**.
 
 ---
 ## 🔥 News
-
+* **[2026.08]** I joined BeOne Medicines as a **full-time researcher**, focusing on AI-driven drug development.
+* **[2026.05]** One paper is accepted by [ICML 2026](https://icml.cc/virtual/2026/poster/64639).
+* **[2026.05]** Successfully completed my **Ph.D. defense** and earned my doctoral degree from Shanghai Jiao Tong University.
 * **[2026.01]** I successfully passed my **Ph.D. Pre-defense** at Shanghai Jiao Tong University.
 * **[2026.01]** Two papers are accepted by [RECOMB 2026](https://recomb.org/recomb2026/).
 * **[2025.11]** Two papers have been accepted by the [GIW (International Conference on Genome Informatics) 2025](https://www.iscb.org/asia2025/home).
