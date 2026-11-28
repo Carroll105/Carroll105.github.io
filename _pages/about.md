@@ -12,6 +12,10 @@ Currently, I am a Research Investigator at the BeOne Institute, [BeOne Medicine]
 
 I got my Ph.D in **Electrical and Computer Engineering** at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/), advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912). My research sits at the intersection of Single-cell Multi-omics, Information Geometry and Machine Learning.
 
+I received my Ph.D. in **Electrical and Computer Engineering** from Shanghai Jiao Tong University, advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912).
+During my Ph.D., I studied the theory and applications of information geometry in single-cell omics, under the mentorship of [Prof. Jingyi Jessica Li](https://en.wikipedia.org/wiki/Jingyi_Jessica_Li) at Fred Hutchinson Cancer Center and the University of Washington, and Prof. Hongyi Xin. My research interests lie at the intersection of single-cell multi-omics, information geometry, and machine learning.
+
+
 I also received joint training at a hospital as a Ph.D. student at [National Center for Cardiovascular Diseases](https://www.nccd.org.cn/News/Columns/Index/1113), Fuwai Hospital, Peking Union Medical College in China, supervised by [Prof.Shengshou Hu](https://www.fuwaihospital.org/News/Articles/Index/44) and [Prof. Liang Chen](https://www.researchgate.net/profile/Liang-Chen-152). 
 
 My work leverages [Mathematics, Statistics and AI](https://carroll105.github.io/) to uncover hidden patterns in biological data to better understand complex disease mechanisms. I aim to translate these insights into predictive models that support target discovery, therapeutic development, and precision medicine.
@@ -20,6 +24,7 @@ My work leverages [Mathematics, Statistics and AI](https://carroll105.github.io/
 
 ---
 ## 🔥 News
+* **[2026.11]** One paper is accepted by [Genome Biology](https://link.springer.com/journal/13059).
 * **[2026.08]** I joined BeOne Medicines as a **full-time researcher**, focusing on AI-driven drug development.
 * **[2026.05]** One paper is accepted by [ICML 2026](https://icml.cc/virtual/2026/poster/64639).
 * **[2026.05]** Successfully completed my **Ph.D. defense** and earned my doctoral degree from Shanghai Jiao Tong University.

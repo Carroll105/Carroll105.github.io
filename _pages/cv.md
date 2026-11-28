@@ -17,7 +17,7 @@ Education
 
 Work experience
 ======
-* 2025.11 - Present: Research Intern
+* 2025.11 - Present: Research Investigator
   * BeOne Medicine, BeOne Institute, Shanghai
   * Duties included: Discovering novel therapeutic targets using bioinformatics and AI to accelerate drug development.
   * Duties included: Integrating multi-omics data with machine learning to resolve disease mechanisms and guide drug discovery.
@@ -37,7 +37,7 @@ Work experience
 
 Research Projects
 ======
-* 2021.09 - Present: Ph.D. Researcher
+* 2021.09 - 2026.06: Ph.D. Researcher
   * Novellab, Shanghai Jiao Tong University (Supervisor: Prof. Hongyi Xin)
   * Proposed "MULE," a novel unsupervised algorithm for single-cell transcriptomics to identify mutually exclusive gene programs without clustering.
   * Identified a new pathological cardiomyocyte subpopulation in DCM and validated that taurine supplementation improves cardiac function in mice.
