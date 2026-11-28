@@ -10,11 +10,10 @@ redirect_from:
 
 Currently, I am a Research Investigator at the BeOne Institute, [BeOne Medicine](https://beonemedicines.com/), advised by [Dr.Minhong Yan](https://beonemedicines.com.br/leadership/minhong-yan-ph-d/) and [Dr. Wei Gu](https://scholar.google.com/citations?user=Eig3MawAAAAJ&hl=en), where I leverage Bioinformatics and Machine Learning to facilitate novel drug target discovery and accelerate translational research in oncology.
 
-I got my Ph.D in **Electrical and Computer Engineering** at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/), advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912). My research sits at the intersection of Single-cell Multi-omics, Information Geometry and Machine Learning.
+<!-- I got my Ph.D in **Electrical and Computer Engineering** at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/), advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912). My research sits at the intersection of Single-cell Multi-omics, Information Geometry and Machine Learning. -->
+I received my Ph.D. in **Electrical and Computer Engineering** from Shanghai Jiao Tong University, advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912). My research interests lie at the intersection of single-cell multi-omics, information geometry, and machine learning.
 
-I received my Ph.D. in **Electrical and Computer Engineering** from Shanghai Jiao Tong University, advised by [Prof. Hongyi Xin](https://gift.sjtu.edu.cn/en/faculty/40912).
-During my Ph.D., I studied the theory and applications of information geometry in single-cell omics, under the mentorship of [Prof. Jingyi Jessica Li](https://en.wikipedia.org/wiki/Jingyi_Jessica_Li) at Fred Hutchinson Cancer Center and the University of Washington, and Prof. Hongyi Xin. My research interests lie at the intersection of single-cell multi-omics, information geometry, and machine learning.
-
+During my Ph.D., I conducted theoretical and applied research on the theory and applications of information-geometric Riemannian metrics for single-cell omics data, under the mentorship of [Prof. Jingyi Jessica Li](https://en.wikipedia.org/wiki/Jingyi_Jessica_Li) at Fred Hutchinson Cancer Center and the University of Washington, and Prof. Hongyi Xin. 
 
 I also received joint training at a hospital as a Ph.D. student at [National Center for Cardiovascular Diseases](https://www.nccd.org.cn/News/Columns/Index/1113), Fuwai Hospital, Peking Union Medical College in China, supervised by [Prof.Shengshou Hu](https://www.fuwaihospital.org/News/Articles/Index/44) and [Prof. Liang Chen](https://www.researchgate.net/profile/Liang-Chen-152). 
 
